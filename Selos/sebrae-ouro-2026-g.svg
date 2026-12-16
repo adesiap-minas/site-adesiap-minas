@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220">
+  <defs>
+    <radialGradient id="goldMain" cx="42%" cy="36%" r="66%">
+      <stop offset="0%"   stop-color="#F7E9A0"/>
+      <stop offset="30%"  stop-color="#E8C84A"/>
+      <stop offset="62%"  stop-color="#C8A020"/>
+      <stop offset="88%"  stop-color="#9A7206"/>
+      <stop offset="100%" stop-color="#7A5600"/>
+    </radialGradient>
+    <radialGradient id="goldSheen" cx="38%" cy="30%" r="50%">
+      <stop offset="0%"   stop-color="#FFFAE0" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#F5D040" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="goldEdge" cx="50%" cy="50%" r="50%">
+      <stop offset="0%"   stop-color="#D4A020" stop-opacity="0"/>
+      <stop offset="82%"  stop-color="#C09010" stop-opacity="0"/>
+      <stop offset="93%"  stop-color="#8B6400" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#5A3C00" stop-opacity="0.9"/>
+    </radialGradient>
+    <filter id="shadow" x="-8%" y="-8%" width="116%" height="116%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#7A5600" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Outer dark ring -->
+  <circle cx="110" cy="110" r="108" fill="#6B4800" filter="url(#shadow)"/>
+  <!-- Thin bright rim -->
+  <circle cx="110" cy="110" r="107" fill="none" stroke="#E8C040" stroke-width="1.5"/>
+  <!-- Main gold body -->
+  <circle cx="110" cy="110" r="104" fill="url(#goldMain)"/>
+  <!-- Specular sheen -->
+  <circle cx="110" cy="110" r="104" fill="url(#goldSheen)"/>
+  <!-- Edge darkening -->
+  <circle cx="110" cy="110" r="104" fill="url(#goldEdge)"/>
+  <!-- Inner decorative ring -->
+  <circle cx="110" cy="110" r="97" fill="none" stroke="#C89A18" stroke-width="1" stroke-opacity="0.6"/>
+  <circle cx="110" cy="110" r="94" fill="none" stroke="#E8D060" stroke-width="0.5" stroke-opacity="0.4"/>
+
+  <!-- "Referência em" -->
+  <text x="110" y="74"
+        text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="13.5"
+        font-weight="400"
+        letter-spacing="0.4"
+        fill="#FFF8E0">Referência em</text>
+
+  <!-- "Atendimento Sebrae" -->
+  <text x="110" y="92"
+        text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="13.5"
+        letter-spacing="0.2"
+        fill="#FFF8E0">Atendimento <tspan font-weight="700">Sebrae</tspan></text>
+
+  <!-- Thin divider line -->
+  <line x1="68" y1="102" x2="152" y2="102" stroke="#E8D060" stroke-width="0.8" stroke-opacity="0.5"/>
+
+  <!-- "OURO" -->
+  <text x="110" y="145"
+        text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="52"
+        font-weight="700"
+        letter-spacing="4"
+        fill="#FFF8E0">OURO</text>
+
+  <!-- Thin divider line -->
+  <line x1="68" y1="156" x2="152" y2="156" stroke="#E8D060" stroke-width="0.8" stroke-opacity="0.5"/>
+
+  <!-- "2026" -->
+  <text x="110" y="174"
+        text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="17"
+        font-weight="400"
+        letter-spacing="4"
+        fill="#FFF8E0">2026</text>
+</svg>
